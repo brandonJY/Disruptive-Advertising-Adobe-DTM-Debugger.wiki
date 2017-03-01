@@ -1,4 +1,3 @@
-# Change Log
 ### Added
 - Sequential javascript section
 - JS beautifer feature to format the javascript
